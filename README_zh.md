@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://grok-automation.com?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=grok-automation-extension&amp;utm_content=zh">
-    <img src="assets/banner.svg" alt="Grok Automation — batch-generate AI images and videos on grok.com" width="100%">
+    <img src="assets/grok-automation-banner.webp" alt="Grok Automation Chrome extension — batch-generate AI images and videos on grok.com and auto-download results" width="100%">
   </a>
 </p>
 
