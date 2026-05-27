@@ -1,5 +1,11 @@
+<p align="center">
+  <a href="https://grok-automation.com?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=grok-automation-extension&amp;utm_content=ja">
+    <img src="assets/banner.svg" alt="Grok Automation — batch-generate AI images and videos on grok.com" width="100%">
+  </a>
+</p>
+
 [![Chrome Web Store からインストール](https://img.shields.io/badge/⬇_Install-Chrome_Web_Store-success?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/grok-automation-%E2%80%94-batch-p/cgnllmfkfodlkpppgdofknpkephlmgoj?hl=ja)
-[![公式サイト](https://img.shields.io/badge/🌐_Website-grok--automation.com-blue?style=for-the-badge)](https://grok-automation.com)
+[![公式サイト](https://img.shields.io/badge/🌐_Website-grok--automation.com-blue?style=for-the-badge)](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=ja)
 
 # 🚀 Grok 自動化 — 一括プロンプト＆自動ダウンロード
 
@@ -13,7 +19,7 @@
 
 サムネイル、ショート動画、ゲームアセット、広告クリエイティブなど、AI コンテンツを大量に制作する方にとって、**Grok Automation** は繰り返しのクリック作業を一掃します。バッチ全体をキューに入れたら、あとは席を立つだけです。
 
-- 🌐 **公式サイト:** https://grok-automation.com
+- 🌐 **公式サイト:** [grok-automation.com](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=ja)
 - 🧩 **インストール:** [Chrome Web Store の Grok Automation](https://chromewebstore.google.com/detail/grok-automation-%E2%80%94-batch-p/cgnllmfkfodlkpppgdofknpkephlmgoj?hl=ja)
 
 ---
@@ -185,7 +191,7 @@ Grok（grok.com）を自動化する Chrome 拡張機能です。プロンプト
 いいえ。Grok Automation は独立したサードパーティ製ツールであり、xAI Corp. と提携・推奨・後援の関係にはありません。「Grok」は xAI の商標です。
 
 **料金はいくらですか？**
-Grok Automation は早期アクセス段階です。現在のプランと料金については [grok-automation.com](https://grok-automation.com) をご覧ください。
+Grok Automation は早期アクセス段階です。現在のプランと料金については [grok-automation.com](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=ja) をご覧ください。
 
 ---
 
@@ -211,7 +217,7 @@ Grok Automation は早期アクセス段階です。現在のプランと料金�
 
 ## 📞 サポート
 
-- 🌐 **公式サイト＆ドキュメント:** [grok-automation.com](https://grok-automation.com)
+- 🌐 **公式サイト＆ドキュメント:** [grok-automation.com](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=ja)
 - 🧩 **Chrome Web Store:** [Grok Automation のページ](https://chromewebstore.google.com/detail/grok-automation-%E2%80%94-batch-p/cgnllmfkfodlkpppgdofknpkephlmgoj?hl=ja)
 
 ---
@@ -223,5 +229,5 @@ Grok Automation は独立したブラウザ拡張機能であり、**xAI Corp. �
 ---
 
 <p align="center">
-  <a href="https://grok-automation.com"><b>🚀 grok-automation.com で始めましょう</b></a>
+  <a href="https://grok-automation.com?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=grok-automation-extension&amp;utm_content=ja"><b>🚀 grok-automation.com で始めましょう</b></a>
 </p>

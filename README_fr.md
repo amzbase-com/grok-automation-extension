@@ -1,5 +1,11 @@
+<p align="center">
+  <a href="https://grok-automation.com?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=grok-automation-extension&amp;utm_content=fr">
+    <img src="assets/banner.svg" alt="Grok Automation — batch-generate AI images and videos on grok.com" width="100%">
+  </a>
+</p>
+
 [![Installer depuis le Chrome Web Store](https://img.shields.io/badge/⬇_Install-Chrome_Web_Store-success?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/grok-automation-%E2%80%94-batch-p/cgnllmfkfodlkpppgdofknpkephlmgoj?hl=fr)
-[![Site web](https://img.shields.io/badge/🌐_Website-grok--automation.com-blue?style=for-the-badge)](https://grok-automation.com)
+[![Site web](https://img.shields.io/badge/🌐_Website-grok--automation.com-blue?style=for-the-badge)](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=fr)
 
 # 🚀 Grok Automation — Prompts par lots & téléchargements automatiques
 
@@ -13,7 +19,7 @@
 
 Si vous créez du contenu IA à grande échelle — miniatures, vidéos courtes, assets de jeu, visuels publicitaires — **Grok Automation** supprime les clics répétitifs : vous mettez tout un lot en file d'attente et vous pouvez vous éloigner.
 
-- 🌐 **Site web :** https://grok-automation.com
+- 🌐 **Site web :** [grok-automation.com](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=fr)
 - 🧩 **Installation :** [Grok Automation sur le Chrome Web Store](https://chromewebstore.google.com/detail/grok-automation-%E2%80%94-batch-p/cgnllmfkfodlkpppgdofknpkephlmgoj?hl=fr)
 
 ---
@@ -185,7 +191,7 @@ Oui. L'automatisation s'exécute localement dans votre navigateur. Vos prompts, 
 Non. Grok Automation est un outil tiers indépendant ; il n'est ni affilié à xAI Corp, ni approuvé ni sponsorisé par celle-ci. « Grok » est une marque déposée de xAI.
 
 **Combien ça coûte ?**
-Grok Automation est en accès anticipé. Consultez [grok-automation.com](https://grok-automation.com) pour connaître les offres et tarifs en vigueur.
+Grok Automation est en accès anticipé. Consultez [grok-automation.com](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=fr) pour connaître les offres et tarifs en vigueur.
 
 ---
 
@@ -211,7 +217,7 @@ Grok Automation est en accès anticipé. Consultez [grok-automation.com](https:/
 
 ## 📞 Assistance
 
-- 🌐 **Site web et documentation :** [grok-automation.com](https://grok-automation.com)
+- 🌐 **Site web et documentation :** [grok-automation.com](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=fr)
 - 🧩 **Chrome Web Store :** [fiche Grok Automation](https://chromewebstore.google.com/detail/grok-automation-%E2%80%94-batch-p/cgnllmfkfodlkpppgdofknpkephlmgoj?hl=fr)
 
 ---
@@ -223,5 +229,5 @@ Grok Automation est une extension de navigateur indépendante ; elle n'est **ni 
 ---
 
 <p align="center">
-  <a href="https://grok-automation.com"><b>🚀 Lancez-vous sur grok-automation.com</b></a>
+  <a href="https://grok-automation.com?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=grok-automation-extension&amp;utm_content=fr"><b>🚀 Lancez-vous sur grok-automation.com</b></a>
 </p>

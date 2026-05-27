@@ -1,5 +1,11 @@
+<p align="center">
+  <a href="https://grok-automation.com?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=grok-automation-extension&amp;utm_content=ko">
+    <img src="assets/banner.svg" alt="Grok Automation — batch-generate AI images and videos on grok.com" width="100%">
+  </a>
+</p>
+
 [![Chrome Web Store에서 설치하기](https://img.shields.io/badge/⬇_Install-Chrome_Web_Store-success?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/grok-automation-%E2%80%94-batch-p/cgnllmfkfodlkpppgdofknpkephlmgoj?hl=ko)
-[![웹사이트](https://img.shields.io/badge/🌐_Website-grok--automation.com-blue?style=for-the-badge)](https://grok-automation.com)
+[![웹사이트](https://img.shields.io/badge/🌐_Website-grok--automation.com-blue?style=for-the-badge)](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=ko)
 
 # 🚀 Grok 자동화 — 일괄 프롬프트 & 자동 다운로드
 
@@ -13,7 +19,7 @@
 
 썸네일, 숏폼 비디오, 게임 에셋, 광고 크리에이티브 등 AI 콘텐츠를 대량으로 제작한다면, **Grok Automation**이 반복적인 클릭을 없애 줍니다. 전체 배치를 큐에 넣고 자리를 떠나도 됩니다.
 
-- 🌐 **웹사이트:** https://grok-automation.com
+- 🌐 **웹사이트:** [grok-automation.com](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=ko)
 - 🧩 **설치:** [Chrome Web Store의 Grok Automation](https://chromewebstore.google.com/detail/grok-automation-%E2%80%94-batch-p/cgnllmfkfodlkpppgdofknpkephlmgoj?hl=ko)
 
 ---
@@ -185,7 +191,7 @@ Grok(grok.com)을 자동화하는 Chrome 확장 프로그램으로, 프롬프트
 아니요. Grok Automation은 독립적인 제3자 도구이며, xAI Corp.과 제휴하거나 후원·보증받는 관계가 아닙니다. "Grok"은 xAI의 상표입니다.
 
 **비용은 얼마인가요?**
-Grok Automation은 얼리 액세스 단계입니다. 현재 플랜과 가격은 [grok-automation.com](https://grok-automation.com)에서 확인하세요.
+Grok Automation은 얼리 액세스 단계입니다. 현재 플랜과 가격은 [grok-automation.com](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=ko)에서 확인하세요.
 
 ---
 
@@ -211,7 +217,7 @@ Grok Automation은 얼리 액세스 단계입니다. 현재 플랜과 가격은 
 
 ## 📞 지원
 
-- 🌐 **웹사이트 & 문서:** [grok-automation.com](https://grok-automation.com)
+- 🌐 **웹사이트 & 문서:** [grok-automation.com](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=ko)
 - 🧩 **Chrome Web Store:** [Grok Automation 페이지](https://chromewebstore.google.com/detail/grok-automation-%E2%80%94-batch-p/cgnllmfkfodlkpppgdofknpkephlmgoj?hl=ko)
 
 ---
@@ -223,5 +229,5 @@ Grok Automation은 독립적인 브라우저 확장 프로그램이며, **xAI Co
 ---
 
 <p align="center">
-  <a href="https://grok-automation.com"><b>🚀 grok-automation.com에서 시작하기</b></a>
+  <a href="https://grok-automation.com?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=grok-automation-extension&amp;utm_content=ko"><b>🚀 grok-automation.com에서 시작하기</b></a>
 </p>

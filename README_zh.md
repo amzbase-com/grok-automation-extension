@@ -1,5 +1,11 @@
+<p align="center">
+  <a href="https://grok-automation.com?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=grok-automation-extension&amp;utm_content=zh">
+    <img src="assets/banner.svg" alt="Grok Automation — batch-generate AI images and videos on grok.com" width="100%">
+  </a>
+</p>
+
 [![从 Chrome Web Store 安装](https://img.shields.io/badge/⬇_Install-Chrome_Web_Store-success?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/grok-automation-%E2%80%94-batch-p/cgnllmfkfodlkpppgdofknpkephlmgoj?hl=zh-CN)
-[![官方网站](https://img.shields.io/badge/🌐_Website-grok--automation.com-blue?style=for-the-badge)](https://grok-automation.com)
+[![官方网站](https://img.shields.io/badge/🌐_Website-grok--automation.com-blue?style=for-the-badge)](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=zh)
 
 # 🚀 Grok 自动化 — 批量提示词与自动下载
 
@@ -13,7 +19,7 @@
 
 如果你要规模化创作 AI 内容——封面缩略图、短视频、游戏素材、广告创意——**Grok Automation** 能帮你省去重复点击：排好一整批任务，然后转身去忙别的就好。
 
-- 🌐 **官方网站：** https://grok-automation.com
+- 🌐 **官方网站：** [grok-automation.com](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=zh)
 - 🧩 **安装：** [在 Chrome Web Store 获取 Grok Automation](https://chromewebstore.google.com/detail/grok-automation-%E2%80%94-batch-p/cgnllmfkfodlkpppgdofknpkephlmgoj?hl=zh-CN)
 
 ---
@@ -185,7 +191,7 @@ Grok Automation 支持全部 **5 种 Grok 生成模式**：
 没有。Grok Automation 是一款独立的第三方工具，与 xAI Corp 没有任何关联，也未获其背书或赞助。"Grok" 是 xAI 的商标。
 
 **它的收费如何？**
-Grok Automation 目前处于早期体验阶段。请访问 [grok-automation.com](https://grok-automation.com) 查看最新的套餐与定价。
+Grok Automation 目前处于早期体验阶段。请访问 [grok-automation.com](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=zh) 查看最新的套餐与定价。
 
 ---
 
@@ -211,7 +217,7 @@ Grok Automation 目前处于早期体验阶段。请访问 [grok-automation.com]
 
 ## 📞 支持
 
-- 🌐 **网站与文档：** [grok-automation.com](https://grok-automation.com)
+- 🌐 **网站与文档：** [grok-automation.com](https://grok-automation.com?utm_source=github&utm_medium=readme&utm_campaign=grok-automation-extension&utm_content=zh)
 - 🧩 **Chrome Web Store：** [Grok Automation 商店页面](https://chromewebstore.google.com/detail/grok-automation-%E2%80%94-batch-p/cgnllmfkfodlkpppgdofknpkephlmgoj?hl=zh-CN)
 
 ---
@@ -223,5 +229,5 @@ Grok Automation 是一款独立的浏览器扩展，**与 xAI Corp 没有任何�
 ---
 
 <p align="center">
-  <a href="https://grok-automation.com"><b>🚀 立即开始：访问 grok-automation.com</b></a>
+  <a href="https://grok-automation.com?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=grok-automation-extension&amp;utm_content=zh"><b>🚀 立即开始：访问 grok-automation.com</b></a>
 </p>
