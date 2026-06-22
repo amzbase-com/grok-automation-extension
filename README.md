@@ -11,7 +11,7 @@
 
 > **Run hundreds of Grok prompts on autopilot.** Batch-generate AI images and videos on grok.com and download every result hands-free.
 
-**Language:** **English** · [中文](README_zh.md) · [한국어](README_ko.md) · [日本語](README_ja.md) · [Deutsch](README_de.md) · [Français](README_fr.md) · [Русский](README_ru.md)
+**Language:** **English** · [简体中文](i18n/README_zh.md) · [Español](i18n/README_es.md) · [हिन्दी](i18n/README_hi.md) · [Português (Brasil)](i18n/README_pt-BR.md) · [العربية](i18n/README_ar.md) · [Русский](i18n/README_ru.md) · [日本語](i18n/README_ja.md) · [Deutsch](i18n/README_de.md) · [Français](i18n/README_fr.md) · [한국어](i18n/README_ko.md) · [Italiano](i18n/README_it.md) · [Bahasa Indonesia](i18n/README_id.md) · [Türkçe](i18n/README_tr.md) · [Tiếng Việt](i18n/README_vi.md) · [Polski](i18n/README_pl.md) · [Nederlands](i18n/README_nl.md) · [ไทย](i18n/README_th.md) · [繁體中文](i18n/README_zh-TW.md) · [Українська](i18n/README_uk.md) · [Filipino](i18n/README_fil.md) · [Bahasa Melayu](i18n/README_ms.md) · [Română](i18n/README_ro.md) · [Svenska](i18n/README_sv.md) · [Čeština](i18n/README_cs.md) · [Ελληνικά](i18n/README_el.md) · [Magyar](i18n/README_hu.md) · [Dansk](i18n/README_da.md) · [Suomi](i18n/README_fi.md) · [Slovenčina](i18n/README_sk.md) · [Norsk Bokmål](i18n/README_nb.md) · [Hrvatski](i18n/README_hr.md) · [Català](i18n/README_ca.md) · [Kiswahili](i18n/README_sw.md) · [Azərbaycan](i18n/README_az.md) · [Afrikaans](i18n/README_af.md) · [Lietuvių](i18n/README_lt.md) · [Latviešu](i18n/README_lv.md) · [Eesti](i18n/README_et.md) · [isiZulu](i18n/README_zu.md) · [Galego](i18n/README_gl.md) · [Euskara](i18n/README_eu.md) · [Íslenska](i18n/README_is.md) · [Gaeilge](i18n/README_ga.md) · [Cymraeg](i18n/README_cy.md)
 
 ---
 

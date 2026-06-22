@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://grok-automation.com?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=grok-automation-extension&amp;utm_content=zh">
-    <img src="assets/grok-automation-banner.webp" alt="Grok Automation Chrome extension — batch-generate AI images and videos on grok.com and auto-download results" width="100%">
+    <img src="../assets/grok-automation-banner.webp" alt="Grok Automation Chrome extension — batch-generate AI images and videos on grok.com and auto-download results" width="100%">
   </a>
 </p>
 
@@ -11,7 +11,7 @@
 
 > **让数百条 Grok 提示词自动跑起来。** 在 grok.com 上批量生成 AI 图片与视频，并全程免手动下载每一个结果。
 
-**语言：** [English](README.md) · **中文** · [한국어](README_ko.md) · [日本語](README_ja.md) · [Deutsch](README_de.md) · [Français](README_fr.md) · [Русский](README_ru.md)
+**语言：** [English](../README.md) · **简体中文** · [Español](README_es.md) · [हिन्दी](README_hi.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [Русский](README_ru.md) · [日本語](README_ja.md) · [Deutsch](README_de.md) · [Français](README_fr.md) · [한국어](README_ko.md) · [Italiano](README_it.md) · [Bahasa Indonesia](README_id.md) · [Türkçe](README_tr.md) · [Tiếng Việt](README_vi.md) · [Polski](README_pl.md) · [Nederlands](README_nl.md) · [ไทย](README_th.md) · [繁體中文](README_zh-TW.md) · [Українська](README_uk.md) · [Filipino](README_fil.md) · [Bahasa Melayu](README_ms.md) · [Română](README_ro.md) · [Svenska](README_sv.md) · [Čeština](README_cs.md) · [Ελληνικά](README_el.md) · [Magyar](README_hu.md) · [Dansk](README_da.md) · [Suomi](README_fi.md) · [Slovenčina](README_sk.md) · [Norsk Bokmål](README_nb.md) · [Hrvatski](README_hr.md) · [Català](README_ca.md) · [Kiswahili](README_sw.md) · [Azərbaycan](README_az.md) · [Afrikaans](README_af.md) · [Lietuvių](README_lt.md) · [Latviešu](README_lv.md) · [Eesti](README_et.md) · [isiZulu](README_zu.md) · [Galego](README_gl.md) · [Euskara](README_eu.md) · [Íslenska](README_is.md) · [Gaeilge](README_ga.md) · [Cymraeg](README_cy.md)
 
 ---
 
